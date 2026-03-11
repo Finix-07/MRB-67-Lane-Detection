@@ -1,0 +1,21 @@
+# Dataset
+TUSimple/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+checkpoints/
+*.pt
+*.pth
+
+# Visualization outputs
+*.png
+
+# OS
+.DS_Store
